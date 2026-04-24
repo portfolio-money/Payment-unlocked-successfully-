@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ts">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            background-color: #eef2f7; 
+            padding: 20px; 
+        }
+        .card { 
+            max-width: 750px; 
+            margin: auto; 
+            background: #fff; 
+            border-radius: 12px; 
+            padding: 30px; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+            text-align: center; 
+        }
+        .logo { 
+            width: 180px; 
+            margin-bottom: 10px; 
+        }
+        h1 { 
+            color: #1a237e; 
+            font-size: 24px;
+        }
+        .top-bar { 
+            display: flex; 
+            justify-content: space-between; 
+            font-size: 14px; 
+            margin: 20px 0; 
+            color: #555; 
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .section { 
+            margin: 15px 0; 
+            text-align: left; 
+        }
+        .section-title { 
+            font-weight: bold; 
+            color: #333; 
+            margin-bottom: 5px; 
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+        .highlight { 
+            background: #e8f5e9; 
+            padding: 15px; 
+            border-left: 5px solid #2e7d32; 
+            margin-top: 15px; 
+            text-align: left; 
+            color: #1b5e20;
+        }
+        .hold { 
+            background: #fff3e0; 
+            padding: 15px; 
+            border-left: 5px solid #f57c00; 
+            margin-top: 15px; 
+            text-align: left; 
+        }
+        .footer { 
+            margin-top: 25px; 
+            font-size: 12px; 
+            color: #777; 
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        .timer-text {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <img src="https://via.placeholder.com/180x60?text=IC+Markets" alt="IC Markets Logo" class="logo">
+    
+    <h1>Portfolio Payment Confirmation</h1>
+    <p>Thank you for unlocking your money on hold. Your profit payment is on the way.</p>
+
+    <div class="top-bar">
+        <div><strong>Reference:</strong> SA-INV-0426</div>
+        <div id="liveDate"></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Client Information</div>
+        <strong>Name:</strong> MR ANDRE AC DE JAGER
+    </div>
+
+    <div class="section">
+        <div class="section-title">Banking Details</div>
+        <strong>Bank:</strong> STANDARD BANK<br>
+        <strong>Account Number:</strong> 10108574472
+    </div>
+
+    <div class="section">
+        <div class="section-title">Status Update</div>
+        <div class="highlight">
+            ✔ Payment Successfully Processed: Your profit and bonus have been processed from <strong>SA Gateway</strong> to <strong>Mr Andre AC De Jager's</strong> account.
+        </div>
+    </div>
+
+    <div class="hold">
+        <div class="section-title" style="color: #d32f2f;">Final Step Required</div>
+        <p>Please pay <strong>R530.00</strong> now to complete the final release process.</p>
+        <p class="timer-text">⚡ You will receive the money 2-5 minutes after completing this step.</p>
+    </div>
+
+    <div class="footer">
+        This is a system-generated statement for your records. <br>
+        © 2026 IC Markets Global. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function showDate() {
+        const now = new Date();
+        document.getElementById("liveDate").innerHTML = now.toLocaleDateString() + " " + now.toLocaleTimeString();
+    }
+    setInterval(showDate, 1000);
+    showDate();
+</script>
+
+</body>
+</html>
